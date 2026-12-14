@@ -1,0 +1,2600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SevaPath — Guided Preparation for Aadhaar Correction Visits. Understand official UIDAI requirements, follow 6 plain-language steps, self-audit readiness, and carry a printable visit summary." />
+  <meta name="theme-color" content="#1F5EA8" />
+  <title>SevaPath — Clear Steps. Confident Visits.</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 4C19.8 4 10 13.8 10 26c0 15.2 22 32 22 32s22-16.8 22-32C54 13.8 44.2 4 32 4z' fill='%231F5EA8'/%3E%3Crect x='20' y='15' width='22' height='24' rx='4' fill='%23FFFFFF'/%3E%3Ccircle cx='44' cy='37' r='10' fill='%230D9488' stroke='%23FFFFFF' stroke-width='2.5'/%3E%3Cpath d='M39.5 37l3 3 6-6' stroke='%23FFFFFF' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --primary: #1F5EA8;
+      --primary-hover: #174B87;
+      --primary-dark: #0F294A;
+      --primary-soft: #EBF2FA;
+      --teal: #0D9488;
+      --teal-hover: #0B7A70;
+      --teal-soft: #E6F7F5;
+      --amber-bg: #FFF4D6;
+      --amber-border: #F59E0B;
+      --amber-text: #92400E;
+      --ink: #0F172A;
+      --slate: #475569;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --canvas: #F7F9FC;
+      --white: #FFFFFF;
+      --radius-lg: 18px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+      --shadow-xs: 0 1px 3px rgba(15, 23, 42, 0.04);
+      --shadow-sm: 0 4px 14px rgba(15, 41, 74, 0.06);
+      --shadow-md: 0 12px 32px rgba(15, 41, 74, 0.10);
+      --max-w: 1120px;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans Devanagari", sans-serif;
+      background-color: var(--canvas);
+      color: var(--ink);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      line-height: 1.5;
+    }
+
+    /* ================= TOP TRANSPARENCY STRIP ================= */
+    .top-notice {
+      background: var(--primary-dark);
+      color: #CBD5E1;
+      font-size: 12px;
+      padding: 7px 16px;
+      text-align: center;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .top-notice strong {
+      color: #5EEAD4;
+      font-weight: 700;
+    }
+
+    /* ================= STICKY RESPONSIVE NAVBAR ================= */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      text-decoration: none;
+      color: inherit;
+      flex-shrink: 0;
+    }
+
+    .brand-text strong {
+      display: block;
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      color: var(--primary-dark);
+      line-height: 1.1;
+    }
+
+    .brand-text span {
+      display: block;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--teal);
+    }
+
+    .desktop-nav {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .desk-link {
+      border: none;
+      background: transparent;
+      color: var(--slate);
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 8px 12px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .desk-link:hover {
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .desk-link.active {
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    .nav-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      background: #F1F5F9;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 2px;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--slate);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--primary);
+      color: var(--white);
+      box-shadow: var(--shadow-xs);
+    }
+
+    .reset-btn {
+      border: 1px solid var(--border);
+      background: var(--white);
+      color: var(--slate);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 7px 11px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .reset-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    /* ================= WORKFLOW STEPPER BAR ================= */
+    .stepper-wrap {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .stepper-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .stepper-steps {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      flex: 1;
+    }
+
+    .stepper-steps::-webkit-scrollbar {
+      display: none;
+    }
+
+    .step-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      border: 1px solid transparent;
+      background: transparent;
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--muted);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+
+    .step-chip:hover {
+      background: #F1F5F9;
+      color: var(--ink);
+    }
+
+    .step-chip .dot {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #E2E8F0;
+      color: var(--slate);
+      font-size: 11px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .step-chip.active {
+      background: var(--primary-soft);
+      border-color: #C5DAF2;
+      color: var(--primary-dark);
+      font-weight: 700;
+    }
+
+    .step-chip.active .dot {
+      background: var(--primary);
+      color: var(--white);
+    }
+
+    .step-chip.visited .dot {
+      background: var(--teal);
+      color: var(--white);
+    }
+
+    .step-count-pill {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--primary-soft);
+      padding: 4px 11px;
+      border-radius: 999px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .progress-rail {
+      height: 3px;
+      background: #E2E8F0;
+      width: 100%;
+    }
+
+    .progress-bar {
+      height: 100%;
+      width: 16.66%;
+      background: linear-gradient(90deg, var(--primary) 0%, var(--teal) 100%);
+      transition: width 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    /* ================= MAIN CONTENT CONTAINER ================= */
+    .main-container {
+      flex: 1;
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 28px 20px 56px;
+    }
+
+    .view {
+      display: none;
+      animation: fadeUp 0.24s ease-out;
+    }
+
+    .view.active {
+      display: block;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ================= TYPOGRAPHY & PAGE HEADERS ================= */
+    .page-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 22px;
+      flex-wrap: wrap;
+    }
+
+    .page-kicker {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: 4px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(26px, 4vw, 38px);
+      line-height: 1.15;
+      font-weight: 800;
+      color: var(--primary-dark);
+      letter-spacing: -0.02em;
+    }
+
+    h2 {
+      margin: 0 0 6px;
+      font-size: clamp(22px, 3vw, 28px);
+      line-height: 1.2;
+      font-weight: 800;
+      color: var(--primary-dark);
+      letter-spacing: -0.015em;
+    }
+
+    h3 {
+      margin: 0 0 8px;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--primary-dark);
+    }
+
+    .lead {
+      margin: 0;
+      font-size: 15.5px;
+      color: var(--slate);
+      max-width: 680px;
+      line-height: 1.55;
+    }
+
+    /* ================= BUTTONS ================= */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 11px 22px;
+      border-radius: 12px;
+      font-size: 14.5px;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+      border: 1.5px solid transparent;
+      text-decoration: none;
+      transition: all 0.16s ease;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: var(--white);
+      box-shadow: 0 4px 14px rgba(31, 94, 168, 0.24);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-teal {
+      background: var(--teal);
+      color: var(--white);
+      box-shadow: 0 4px 14px rgba(13, 148, 136, 0.24);
+    }
+
+    .btn-teal:hover {
+      background: var(--teal-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background: var(--white);
+      color: var(--primary);
+      border-color: var(--primary);
+    }
+
+    .btn-outline:hover {
+      background: var(--primary-soft);
+    }
+
+    .btn-ghost {
+      background: var(--white);
+      color: var(--slate);
+      border-color: var(--border);
+    }
+
+    .btn-ghost:hover {
+      border-color: #94A3B8;
+      color: var(--ink);
+      background: #F8FAFC;
+    }
+
+    .btn-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 24px;
+      flex-wrap: wrap;
+    }
+
+    .btn-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    /* ================= RESPONSIVE LAYOUT GRIDS ================= */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .split-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.55fr) minmax(300px, 1fr);
+      gap: 22px;
+      align-items: start;
+    }
+
+    /* ================= CARDS & BANNERS ================= */
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .hero-panel {
+      background: linear-gradient(135deg, #0F294A 0%, #1F5EA8 62%, #136B8A 100%);
+      color: var(--white);
+      border-radius: 22px;
+      padding: 36px 34px;
+      box-shadow: var(--shadow-md);
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(260px, 0.85fr);
+      gap: 28px;
+      align-items: center;
+      margin-bottom: 24px;
+    }
+
+    .hero-panel h1 {
+      color: var(--white);
+    }
+
+    .hero-panel .lead {
+      color: #DCE9F9;
+      margin-bottom: 20px;
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      color: #5EEAD4;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .hero-stats-card {
+      background: rgba(255, 255, 255, 0.10);
+      border: 1px solid rgba(255, 255, 255, 0.20);
+      backdrop-filter: blur(8px);
+      border-radius: 16px;
+      padding: 20px;
+    }
+
+    .hero-stat-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      padding: 9px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .hero-stat-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .hero-stat-icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: rgba(94, 234, 212, 0.18);
+      color: #5EEAD4;
+      font-weight: 800;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .hero-stat-item strong {
+      display: block;
+      font-size: 13.5px;
+      color: var(--white);
+    }
+
+    .hero-stat-item span {
+      display: block;
+      font-size: 12px;
+      color: #CBD5E1;
+    }
+
+    /* Home 3-Step Shortcut Cards */
+    .roadmap-card {
+      background: var(--white);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      width: 100%;
+    }
+
+    .roadmap-card:hover {
+      border-color: var(--primary);
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .roadmap-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .num-pill {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 14px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .roadmap-card strong {
+      font-size: 16px;
+      color: var(--primary-dark);
+    }
+
+    .roadmap-card p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--slate);
+      line-height: 1.48;
+    }
+
+    .roadmap-cta {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--primary);
+      margin-top: auto;
+    }
+
+    /* Amber Disclaimer */
+    .amber-callout {
+      background: var(--amber-bg);
+      border: 1px solid #FCD34D;
+      border-left: 4px solid var(--amber-border);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      color: var(--amber-text);
+      font-size: 13.5px;
+      line-height: 1.5;
+      margin-top: 18px;
+    }
+
+    .amber-callout strong {
+      display: block;
+      font-size: 13.8px;
+      margin-bottom: 3px;
+    }
+
+    /* Context Service Strip */
+    .service-context-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--primary-dark);
+      color: var(--white);
+      border-radius: var(--radius-md);
+      padding: 14px 18px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+
+    .service-context-bar small {
+      display: block;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #93C5FD;
+      font-weight: 700;
+    }
+
+    .service-context-bar strong {
+      font-size: 16px;
+    }
+
+    .change-btn {
+      background: rgba(255, 255, 255, 0.14);
+      color: #E0F2FE;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 9px;
+      padding: 6px 13px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .change-btn:hover {
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    /* Radio Service Cards */
+    .service-card {
+      background: var(--white);
+      border: 2px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+      box-shadow: var(--shadow-xs);
+      min-height: 104px;
+    }
+
+    .service-card:hover {
+      border-color: #93B7E2;
+      background: #FAFCFF;
+    }
+
+    .service-card.selected {
+      border-color: var(--primary);
+      background: #F2F7FD;
+      box-shadow: 0 0 0 4px rgba(31, 94, 168, 0.12);
+    }
+
+    .radio-ring {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 2px solid #94A3B8;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .service-card.selected .radio-ring {
+      border-color: var(--primary);
+    }
+
+    .service-card.selected .radio-ring::after {
+      content: "";
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background: var(--primary);
+    }
+
+    .service-card strong {
+      display: block;
+      font-size: 16px;
+      color: var(--primary-dark);
+      margin-bottom: 4px;
+    }
+
+    .service-card p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--slate);
+      line-height: 1.45;
+    }
+
+    /* Source Verification Panel */
+    .source-card {
+      background: var(--primary-soft);
+      border: 1.5px solid #C5DAF2;
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      position: sticky;
+      top: 132px;
+    }
+
+    .verified-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--teal-soft);
+      color: #0F766E;
+      border: 1px solid #99F6E4;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 11px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .official-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: var(--white);
+      border: 1px solid #CBD5E1;
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-top: 10px;
+      text-decoration: none;
+      color: var(--primary);
+      font-size: 14px;
+      font-weight: 700;
+      transition: all 0.15s ease;
+    }
+
+    .official-link:hover {
+      border-color: var(--primary);
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-xs);
+    }
+
+    .official-link span {
+      display: block;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .helpline-box {
+      margin-top: 14px;
+      background: var(--white);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--primary-dark);
+      border: 1px dashed #93B7E2;
+    }
+
+    .bullet-list {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--slate);
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .bullet-list li {
+      margin-bottom: 8px;
+    }
+
+    .card-title-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .icon-circle {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 13px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    /* Process Guide 6 Steps */
+    .step-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .step-num {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: var(--white);
+      font-size: 14px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .step-card strong {
+      display: block;
+      font-size: 15px;
+      color: var(--primary-dark);
+      margin-bottom: 4px;
+    }
+
+    .step-card p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--slate);
+      line-height: 1.48;
+    }
+
+    .qa-panel {
+      background: #F0FDFA;
+      border: 1.5px solid #99F6E4;
+      border-radius: var(--radius-lg);
+      padding: 18px 20px;
+      margin-top: 20px;
+    }
+
+    /* Checklist & Notes */
+    .meter-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 18px 20px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .meter-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .meter-pill {
+      font-size: 14px;
+      font-weight: 800;
+      color: #0F766E;
+      background: var(--teal-soft);
+      padding: 5px 13px;
+      border-radius: 999px;
+    }
+
+    .meter-track {
+      height: 10px;
+      background: #E2E8F0;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .meter-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--teal) 0%, #14B8A6 100%);
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 13px;
+      background: var(--white);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      margin-bottom: 10px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      user-select: none;
+      min-height: 60px;
+    }
+
+    .check-item:hover {
+      border-color: #99D5CF;
+      background: #FAFFFE;
+    }
+
+    .check-item.checked {
+      border-color: var(--teal);
+      background: #F0FDFA;
+    }
+
+    .chk-box {
+      width: 24px;
+      height: 24px;
+      border-radius: 7px;
+      border: 2px solid #94A3B8;
+      background: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+      color: var(--white);
+      font-weight: 800;
+      font-size: 14px;
+      transition: all 0.15s ease;
+    }
+
+    .check-item.checked .chk-box {
+      background: var(--teal);
+      border-color: var(--teal);
+    }
+
+    .check-item strong {
+      display: block;
+      font-size: 14.5px;
+      color: var(--ink);
+      margin-bottom: 2px;
+    }
+
+    .check-item span {
+      display: block;
+      font-size: 13px;
+      color: var(--slate);
+    }
+
+    .form-label {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin: 12px 0 5px;
+    }
+
+    .form-input {
+      width: 100%;
+      padding: 11px 12px;
+      border: 1.5px solid #CBD5E1;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-family: inherit;
+      color: var(--ink);
+      background: #F8FAFC;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .form-input:focus {
+      outline: none;
+      border-color: var(--primary);
+      background: var(--white);
+    }
+
+    /* Visit Summary Status & Preview */
+    .status-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 16px;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      margin-bottom: 10px;
+    }
+
+    .status-item strong {
+      display: block;
+      font-size: 14.5px;
+      color: var(--ink);
+    }
+
+    .status-item small {
+      display: block;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .badge {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .badge-done {
+      background: var(--teal-soft);
+      color: #0F766E;
+    }
+
+    .badge-pending {
+      background: var(--amber-bg);
+      color: var(--amber-text);
+    }
+
+    .summary-sheet-preview {
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.2px;
+      line-height: 1.55;
+      color: var(--ink);
+      white-space: pre-wrap;
+      max-height: 390px;
+      overflow-y: auto;
+    }
+
+    /* ================= FOOTER ================= */
+    .site-footer {
+      background: var(--white);
+      border-top: 1px solid var(--border);
+      padding: 18px 20px;
+      margin-top: auto;
+    }
+
+    .footer-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    /* ================= MOBILE BOTTOM NAV (ONLY < 768px) ================= */
+    .mobile-bottom-nav {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid var(--border);
+      padding: 6px 8px calc(8px + env(safe-area-inset-bottom, 0px));
+      grid-template-columns: repeat(4, 1fr);
+      gap: 4px;
+      box-shadow: 0 -4px 16px rgba(15, 23, 42, 0.06);
+    }
+
+    .mob-nav-btn {
+      border: none;
+      background: transparent;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      min-height: 46px;
+      border-radius: 10px;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .mob-nav-btn svg {
+      width: 20px;
+      height: 20px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .mob-nav-btn.active {
+      color: var(--primary);
+      background: var(--primary-soft);
+      font-weight: 700;
+    }
+
+    /* ================= TOAST ================= */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: var(--primary-dark);
+      color: var(--white);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 10px 16px;
+      border-radius: 10px;
+      box-shadow: var(--shadow-md);
+      opacity: 0;
+      transform: translateY(12px);
+      pointer-events: none;
+      transition: all 0.2s ease;
+      z-index: 80;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Dedicated Clean Print View */
+    #print-sheet {
+      display: none;
+    }
+
+    /* ================= RESPONSIVE BREAKPOINTS ================= */
+    @media (max-width: 960px) {
+      .desktop-nav {
+        display: none;
+      }
+      .hero-panel {
+        grid-template-columns: 1fr;
+        padding: 26px 22px;
+      }
+      .split-layout {
+        grid-template-columns: 1fr;
+      }
+      .source-card {
+        position: static;
+      }
+      .grid-3 {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-inner {
+        padding: 10px 14px;
+      }
+      .stepper-inner {
+        padding: 8px 14px;
+      }
+      .main-container {
+        padding: 18px 14px 96px;
+      }
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+      .site-footer {
+        padding-bottom: 84px;
+      }
+      .mobile-bottom-nav {
+        display: grid;
+      }
+      .btn-row .btn {
+        width: 100%;
+      }
+      .btn-group {
+        width: 100%;
+      }
+      .btn-group .btn {
+        flex: 1;
+      }
+      .toast {
+        bottom: 82px;
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%) translateY(12px);
+      }
+      .toast.show {
+        transform: translateX(-50%) translateY(0);
+      }
+      .reset-btn span {
+        display: none;
+      }
+    }
+
+    /* ================= PRINT MEDIA STYLESHEET ================= */
+    @media print {
+      body {
+        background: #FFFFFF !important;
+      }
+      .top-notice, .navbar, .stepper-wrap, .main-container, .site-footer, .mobile-bottom-nav, .toast {
+        display: none !important;
+      }
+      #print-sheet {
+        display: block !important;
+        padding: 20px;
+        font-family: Arial, sans-serif;
+        color: #0F172A;
+      }
+      #print-sheet h1 {
+        font-size: 20px;
+        color: #1F5EA8;
+        border-bottom: 2px solid #1F5EA8;
+        padding-bottom: 8px;
+        margin: 0 0 14px;
+      }
+      #print-sheet pre {
+        white-space: pre-wrap;
+        font-family: Arial, sans-serif;
+        font-size: 13px;
+        line-height: 1.55;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Transparency Banner -->
+  <div class="top-notice" id="top-notice">
+    <strong>Independent Student Project (Team 6 • IIT Madras BS Degree)</strong> — Not an official UIDAI website. Zero personal ID data collected.
+  </div>
+
+  <!-- Sticky Responsive Navbar -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="#step-1" onclick="goToStep(1); return false;">
+        <svg width="36" height="36" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M32 4C19.8 4 10 13.8 10 26c0 15.2 22 32 22 32s22-16.8 22-32C54 13.8 44.2 4 32 4z" fill="#1F5EA8"/>
+          <rect x="20" y="15" width="22" height="24" rx="4" fill="#FFFFFF"/>
+          <path d="M24 22l2 2 4-4M24 28l2 2 4-4M24 34l2 2 4-4" stroke="#0D9488" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="33" y1="22" x2="39" y2="22" stroke="#1F5EA8" stroke-width="2.2" stroke-linecap="round"/>
+          <line x1="33" y1="28" x2="39" y2="28" stroke="#1F5EA8" stroke-width="2.2" stroke-linecap="round"/>
+          <line x1="33" y1="34" x2="39" y2="34" stroke="#1F5EA8" stroke-width="2.2" stroke-linecap="round"/>
+          <circle cx="44" cy="37" r="10" fill="#0D9488" stroke="#FFFFFF" stroke-width="2.5"/>
+          <path d="M39.5 37l3 3 6-6" stroke="#FFFFFF" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div class="brand-text">
+          <strong>SEVAPATH</strong>
+          <span id="brand-tagline">Clear steps. Confident visits.</span>
+        </div>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <button class="desk-link active" id="dnav-1" onclick="goToStep(1)" data-i18n="nav_home">Home</button>
+        <button class="desk-link" id="dnav-2" onclick="goToStep(2)" data-i18n="nav_service">Select Service</button>
+        <button class="desk-link" id="dnav-3" onclick="goToStep(3)" data-i18n="nav_req">Requirements</button>
+        <button class="desk-link" id="dnav-4" onclick="goToStep(4)" data-i18n="nav_guide">Process Guide</button>
+        <button class="desk-link" id="dnav-5" onclick="goToStep(5)" data-i18n="nav_check">Checklist</button>
+        <button class="desk-link" id="dnav-6" onclick="goToStep(6)" data-i18n="nav_summary">Summary</button>
+      </nav>
+
+      <div class="nav-controls">
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button class="lang-btn active" id="lang-en" onclick="setLang('en')">EN</button>
+          <button class="lang-btn" id="lang-hi" onclick="setLang('hi')">हिन्दी</button>
+        </div>
+        <button class="reset-btn" onclick="resetApp()" title="Reset checklist and notes">↻ <span data-i18n="btn_reset">Reset</span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Persistent 6-Stage Progress Stepper -->
+  <div class="stepper-wrap">
+    <div class="stepper-inner">
+      <div class="stepper-steps" id="stepper-chips"></div>
+      <span class="step-count-pill" id="step-count-pill">Step 1 / 6</span>
+    </div>
+    <div class="progress-rail">
+      <div class="progress-bar" id="top-progress-bar"></div>
+    </div>
+  </div>
+
+  <!-- Main Responsive Content -->
+  <main class="main-container">
+
+    <!-- ==================== STEP 1: HOME ==================== -->
+    <section class="view active" id="view-1">
+      <div class="hero-panel">
+        <div>
+          <span class="hero-pill" id="hero-pill">Guided Aadhaar Visit Preparation • Free &amp; Private</span>
+          <h1 id="hero-title">Prepare before you visit. Avoid "one more trip."</h1>
+          <p class="lead" id="hero-lead">
+            Review verified official UIDAI guidance, follow six plain-language steps, self-audit your documents, and carry a one-page printable summary before travelling to a centre.
+          </p>
+          <div class="btn-group">
+            <button class="btn btn-teal" onclick="goToStep(2)" id="hero-cta-primary">Start Preparation →</button>
+            <button class="btn" style="background:rgba(255,255,255,0.14); color:#fff; border-color:rgba(255,255,255,0.28);" onclick="goToStep(5)" id="hero-cta-sec">Jump to Checklist</button>
+          </div>
+        </div>
+
+        <div class="hero-stats-card">
+          <div class="hero-stat-item">
+            <div class="hero-stat-icon">✓</div>
+            <div>
+              <strong id="stat-1-t">Official Sources Only</strong>
+              <span id="stat-1-d">Direct links to uidai.gov.in &amp; myAadhaar with last-checked date.</span>
+            </div>
+          </div>
+          <div class="hero-stat-item">
+            <div class="hero-stat-icon">6</div>
+            <div>
+              <strong id="stat-2-t">6 Plain-Language Steps</strong>
+              <span id="stat-2-d">Clear sequence from document prep to retaining your URN slip.</span>
+            </div>
+          </div>
+          <div class="hero-stat-item">
+            <div class="hero-stat-icon">🔒</div>
+            <div>
+              <strong id="stat-3-t">Zero Personal Data Stored</strong>
+              <span id="stat-3-d">We never ask for or store your personal identification number.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-head" style="margin-bottom: 14px;">
+        <div>
+          <span class="page-kicker" id="home-kicker">3-STEP PREPARATION ROADMAP</span>
+          <h2 id="home-sec-title">How SevaPath gets you centre-ready</h2>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <button class="roadmap-card" onclick="goToStep(3)">
+          <div class="roadmap-top">
+            <span class="num-pill">01</span>
+            <span style="color:var(--muted); font-weight:700;">→</span>
+          </div>
+          <strong id="rm-1-t">Understand requirements</strong>
+          <p id="rm-1-d">Verify the exact official supporting document list and centre-specific checks instead of relying on outdated blogs.</p>
+          <span class="roadmap-cta" id="rm-1-c">View requirements →</span>
+        </button>
+
+        <button class="roadmap-card" onclick="goToStep(4)">
+          <div class="roadmap-top">
+            <span class="num-pill">02</span>
+            <span style="color:var(--muted); font-weight:700;">→</span>
+          </div>
+          <strong id="rm-2-t">Follow the 6 steps</strong>
+          <p id="rm-2-d">Scan the end-to-end visit workflow in clear everyday language, plus suggested questions to ask at the counter.</p>
+          <span class="roadmap-cta" id="rm-2-c">Read process guide →</span>
+        </button>
+
+        <button class="roadmap-card" onclick="goToStep(5)">
+          <div class="roadmap-top">
+            <span class="num-pill">03</span>
+            <span style="color:var(--muted); font-weight:700;">→</span>
+          </div>
+          <strong id="rm-3-t">Check your readiness</strong>
+          <p id="rm-3-d">Tick off your interactive 5-item readiness audit and save or print a clean 1-page Visit Summary before leaving home.</p>
+          <span class="roadmap-cta" id="rm-3-c">Open readiness checklist →</span>
+        </button>
+      </div>
+
+      <div class="amber-callout" id="home-disclaimer">
+        <strong>Preparation Guide Only — Not an Official UIDAI Portal</strong>
+        SevaPath is an independent Design Thinking student project (Team 6, IIT Madras BS Degree). Completing this checklist helps organise your visit, but does not book an appointment or guarantee document acceptance at a centre.
+      </div>
+    </section>
+
+    <!-- ==================== STEP 2: SELECT SERVICE ==================== -->
+    <section class="view" id="view-2">
+      <div class="page-head">
+        <div>
+          <span class="page-kicker" id="s2-kicker">STEP 2 OF 6 • CONTEXTUAL SETUP</span>
+          <h2 id="s2-title">Select your Aadhaar update service</h2>
+          <p class="lead" id="s2-lead">Choose the update you are preparing for. Your choice automatically tailors the document requirements, 6-step guide, checklist, and visit summary.</p>
+        </div>
+      </div>
+
+      <div class="grid-2" id="service-cards-grid"></div>
+
+      <div class="amber-callout" id="s2-caution">
+        <strong>Before continuing</strong>
+        Confirm your exact update category and applicable lifetime update limits on official UIDAI channels before travelling to a centre.
+      </div>
+
+      <div class="btn-row">
+        <button class="btn btn-ghost" onclick="goToStep(1)" data-i18n="btn_back_home">← Back to Home</button>
+        <button class="btn btn-primary" onclick="goToStep(3)" data-i18n="btn_to_req">Continue to Requirements →</button>
+      </div>
+    </section>
+
+    <!-- ==================== STEP 3: REVIEW REQUIREMENTS ==================== -->
+    <section class="view" id="view-3">
+      <div class="page-head">
+        <div>
+          <span class="page-kicker" id="s3-kicker">STEP 3 OF 6 • SOURCE-VERIFIED GUIDANCE</span>
+          <h2 id="s3-title">Review requirements &amp; official sources</h2>
+          <p class="lead" id="s3-lead">Cross-check your original documents against official UIDAI portals so you never get turned away over outdated lists.</p>
+        </div>
+      </div>
+
+      <div class="service-context-bar">
+        <div>
+          <small data-i18n="lbl_selected_service">Selected Service</small>
+          <strong id="req-service-name">Address update</strong>
+        </div>
+        <button class="change-btn" onclick="goToStep(2)" data-i18n="btn_change">Change Service</button>
+      </div>
+
+      <div class="split-layout">
+        <div>
+          <div class="card" style="margin-bottom: 16px;">
+            <div class="card-title-row">
+              <span class="icon-circle">i</span>
+              <h3 style="margin:0;" id="req-doc-heading">Supporting documents (Proof of Address)</h3>
+            </div>
+            <ul class="bullet-list" id="req-doc-list"></ul>
+          </div>
+
+          <div class="card">
+            <div class="card-title-row">
+              <span class="icon-circle" style="background:#FEF3C7; color:#92400E;">!</span>
+              <h3 style="margin:0;" id="req-centre-heading">Confirm directly with your chosen centre</h3>
+            </div>
+            <ul class="bullet-list" id="req-centre-list"></ul>
+          </div>
+
+          <div class="amber-callout" id="s3-caution">
+            <strong>Important Exception Notice</strong>
+            Published checklists may not cover case-specific exceptions (such as spelling mismatches across documents or Head-of-Family updates). Confirm unclear details at the centre first.
+          </div>
+        </div>
+
+        <aside class="source-card">
+          <span class="verified-badge" id="verified-badge">✓ Official Source Verified • Last checked: 14 Dec 2026</span>
+          <h3 style="margin-bottom:6px;" id="src-title">Verify on Official UIDAI Channels</h3>
+          <p style="margin:0 0 12px; font-size:13.5px; color:var(--slate);" id="src-desc">
+            Always open UIDAI's official portals directly to view the latest accepted document list, fee structure, and centre locator:
+          </p>
+          <a class="official-link" href="https://uidai.gov.in/" target="_blank" rel="noopener noreferrer">
+            <div>
+              Official UIDAI Portal
+              <span>uidai.gov.in — Official supporting document lists &amp; circulars</span>
+            </div>
+            <span>↗</span>
+          </a>
+          <a class="official-link" href="https://myaadhaar.uidai.gov.in/" target="_blank" rel="noopener noreferrer">
+            <div>
+              myAadhaar &amp; Centre Locator
+              <span>myaadhaar.uidai.gov.in — Locate centre, online options &amp; status</span>
+            </div>
+            <span>↗</span>
+          </a>
+          <div class="helpline-box" id="helpline-box">
+            Official UIDAI Toll-Free Helpline: 1947
+          </div>
+        </aside>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn btn-ghost" onclick="goToStep(2)" data-i18n="btn_back_service">← Back to Service</button>
+        <button class="btn btn-primary" onclick="goToStep(4)" data-i18n="btn_to_guide">Continue to Process Guide →</button>
+      </div>
+    </section>
+
+    <!-- ==================== STEP 4: PROCESS GUIDE ==================== -->
+    <section class="view" id="view-4">
+      <div class="page-head">
+        <div>
+          <span class="page-kicker" id="s4-kicker">STEP 4 OF 6 • PLAIN-LANGUAGE WORKFLOW</span>
+          <h2 id="s4-title">Understand the 6-step visit process</h2>
+          <p class="lead" id="s4-lead">Follow these six clear, sequential steps for your selected update so you know exactly what happens before, during, and after the counter visit.</p>
+        </div>
+      </div>
+
+      <div class="service-context-bar">
+        <div>
+          <small data-i18n="lbl_selected_service">Selected Service</small>
+          <strong id="guide-service-name">Address update</strong>
+        </div>
+        <button class="change-btn" onclick="goToStep(2)" data-i18n="btn_change">Change Service</button>
+      </div>
+
+      <div class="grid-2" id="steps-grid"></div>
+
+      <div class="qa-panel">
+        <div class="card-title-row" style="margin-bottom:8px;">
+          <span class="icon-circle" style="background:#CCFBF1; color:#0F766E;">?</span>
+          <h3 style="margin:0; color:#0F766E;" id="qa-heading">Suggested questions to ask at the centre</h3>
+        </div>
+        <ul class="bullet-list" id="qa-list" style="color:var(--ink);"></ul>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn btn-ghost" onclick="goToStep(3)" data-i18n="btn_back_req">← Back to Requirements</button>
+        <button class="btn btn-primary" onclick="goToStep(5)" data-i18n="btn_to_check">Open Readiness Checklist →</button>
+      </div>
+    </section>
+
+    <!-- ==================== STEP 5: READINESS CHECKLIST ==================== -->
+    <section class="view" id="view-5">
+      <div class="page-head">
+        <div>
+          <span class="page-kicker" id="s5-kicker">STEP 5 OF 6 • SELF-AUDIT BEFORE TRAVELLING</span>
+          <h2 id="s5-title">Your pre-visit readiness checklist</h2>
+          <p class="lead" id="s5-lead">Tick each item as you complete it. Progress syncs live to your portable Visit Summary.</p>
+        </div>
+      </div>
+
+      <div class="split-layout">
+        <div>
+          <div class="meter-card">
+            <div class="meter-row">
+              <div>
+                <strong style="font-size:15.5px;" id="meter-heading">Preparation progress</strong>
+                <div style="font-size:13px; color:var(--muted);" id="meter-sub">Tap each completed step below</div>
+              </div>
+              <span class="meter-pill" id="meter-count">0 of 5</span>
+            </div>
+            <div class="meter-track">
+              <div class="meter-fill" id="meter-fill"></div>
+            </div>
+          </div>
+
+          <div id="checklist-container"></div>
+
+          <div class="amber-callout" id="s5-caution">
+            <strong>Preparation Tool Only — Not an Appointment</strong>
+            Completing this self-audit helps ensure you do not forget essential items. It does not reserve a centre token or guarantee operator approval.
+          </div>
+        </div>
+
+        <aside class="card" style="position: sticky; top: 132px;">
+          <div class="card-title-row">
+            <span class="icon-circle">✎</span>
+            <h3 style="margin:0;" id="notes-heading">My Centre Visit Notes (Optional)</h3>
+          </div>
+          <p style="margin:0 0 8px; font-size:13px; color:var(--muted);" id="notes-sub">
+            Stored strictly in your own browser (localStorage) so it appears on your printable Visit Summary.
+          </p>
+
+          <label class="form-label" for="input-centre" id="lbl-centre">Centre Name / Locality</label>
+          <input class="form-input" id="input-centre" type="text" placeholder="e.g., Nearest Aadhaar Seva Kendra / Post Office" oninput="updateNotes()" />
+
+          <label class="form-label" for="input-time" id="lbl-time">Operating Hours / Planned Visit Time</label>
+          <input class="form-input" id="input-time" type="text" placeholder="e.g., 10:00 AM – 1:00 PM (Mon–Sat)" oninput="updateNotes()" />
+
+          <label class="form-label" for="input-reminder" id="lbl-reminder">Personal Reminder (e.g., questions to ask)</label>
+          <input class="form-input" id="input-reminder" type="text" placeholder="e.g., Carry original rent agreement + utility bill" oninput="updateNotes()" />
+
+          <button class="btn btn-teal" style="width:100%; margin-top:16px;" onclick="goToStep(6)" data-i18n="btn_to_summary">View Visit Summary →</button>
+        </aside>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn btn-ghost" onclick="goToStep(4)" data-i18n="btn_back_guide">← Back to Process Guide</button>
+        <button class="btn btn-teal" onclick="goToStep(6)" data-i18n="btn_to_summary">View Visit Summary →</button>
+      </div>
+    </section>
+
+    <!-- ==================== STEP 6: VISIT SUMMARY ==================== -->
+    <section class="view" id="view-6">
+      <div class="page-head">
+        <div>
+          <span class="page-kicker" id="s6-kicker">STEP 6 OF 6 • PORTABLE PRE-VISIT SNAPSHOT</span>
+          <h2 id="s6-title">Your visit summary</h2>
+          <p class="lead" id="s6-lead">Review your readiness at a glance, print a clean one-page PDF sheet, or save an offline copy before stepping out.</p>
+        </div>
+        <div class="btn-group">
+          <button class="btn btn-teal" onclick="printSummary()" id="btn-print-top">🖨 Print / Save PDF</button>
+          <button class="btn btn-outline" onclick="downloadSummary()" id="btn-dl-top">⬇ Download (.txt)</button>
+        </div>
+      </div>
+
+      <div class="service-context-bar">
+        <div>
+          <small data-i18n="lbl_selected_service">Selected Service</small>
+          <strong id="sum-service-name">Address update</strong>
+        </div>
+        <span class="step-count-pill" style="background:var(--teal); color:#fff;" id="sum-ready-badge">0 / 5 Ready</span>
+      </div>
+
+      <div class="split-layout">
+        <div>
+          <h3 style="margin-bottom:10px;" id="sum-ov-head">Live Preparation Overview</h3>
+
+          <div class="status-item">
+            <div>
+              <strong id="st-guide-t">Official UIDAI guidance</strong>
+              <small id="st-guide-s">Verified official document list &amp; rules</small>
+            </div>
+            <span class="badge badge-pending" id="sum-pill-guidance">Pending</span>
+          </div>
+
+          <div class="status-item">
+            <div>
+              <strong id="st-doc-t">Original supporting documents</strong>
+              <small id="sum-doc-sub">Original Proof of Address (PoA) document</small>
+            </div>
+            <span class="badge badge-pending" id="sum-pill-docs">In progress</span>
+          </div>
+
+          <div class="status-item">
+            <div>
+              <strong id="st-centre-t">Centre details &amp; visit timing</strong>
+              <small id="sum-centre-sub">To be confirmed before visit</small>
+            </div>
+            <span class="badge badge-pending" id="sum-pill-centre">Confirm</span>
+          </div>
+
+          <div class="card" style="margin-top:16px;">
+            <div class="card-title-row">
+              <span class="icon-circle" style="background:var(--teal-soft); color:#0F766E;">✓</span>
+              <h3 style="margin:0;" id="urn-head">After your visit: Retain your Acknowledgement Slip</h3>
+            </div>
+            <ul class="bullet-list" id="urn-list">
+              <li>Collect the printed official <strong>Acknowledgement Slip</strong> containing your Update Request Number (URN) and timestamp before leaving the counter.</li>
+              <li>Track update status strictly via <strong>myaadhaar.uidai.gov.in</strong> or toll-free helpline <strong>1947</strong>.</li>
+            </ul>
+          </div>
+
+          <div class="amber-callout" id="s6-caution">
+            <strong>Independent Academic Prototype (Team 6)</strong>
+            SevaPath is a student Design Thinking project for IIT Madras BS Degree (BSMS4002) and is not affiliated with UIDAI. Confirm final requirements on official UIDAI portals.
+          </div>
+        </div>
+
+        <aside class="card">
+          <div class="card-title-row" style="justify-content:space-between;">
+            <h3 style="margin:0;" id="preview-head">Printable One-Page Sheet Preview</h3>
+          </div>
+          <div class="summary-sheet-preview" id="summary-preview-text"></div>
+          <div class="btn-group" style="margin-top:14px;">
+            <button class="btn btn-primary" style="flex:1;" onclick="printSummary()" id="btn-print-main">🖨 Print / Save PDF</button>
+            <button class="btn btn-outline" style="flex:1;" onclick="copySummary()" id="btn-copy-main">📋 Copy Text</button>
+          </div>
+          <button class="btn btn-ghost" style="width:100%; margin-top:10px;" onclick="downloadSummary()" id="btn-dl-main">⬇ Download Offline Summary (.txt)</button>
+        </aside>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn btn-ghost" onclick="goToStep(5)" data-i18n="btn_back_check">← Edit Checklist or Centre Notes</button>
+        <button class="btn btn-outline" onclick="goToStep(1)" data-i18n="btn_start_over">Return to Home</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer" id="site-footer">
+    <div class="footer-inner">
+      <div><strong>SevaPath</strong> — Clear steps. Confident visits. • Team 6: Mohd Saqib, Tanmay Malhotra, Taniya Chouhan, Harsh Kumar (IIT Madras BS Degree • BSMS4002 • T3-2026)</div>
+      <div>No Outdated Blogs • No False Promises • Built for Clarity (Zero personal ID storage)</div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Navigation (GP3 Fix: 4th tab = "Summary") -->
+  <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+    <button class="mob-nav-btn active" id="mnav-1" onclick="goToStep(1)">
+      <svg viewBox="0 0 24 24"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 001 1h12a1 1 0 001-1V9.5"/></svg>
+      <span data-i18n="nav_home">Home</span>
+    </button>
+    <button class="mob-nav-btn" id="mnav-3" onclick="goToStep(3)">
+      <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>
+      <span data-i18n="mob_guide">Guide</span>
+    </button>
+    <button class="mob-nav-btn" id="mnav-5" onclick="goToStep(5)">
+      <svg viewBox="0 0 24 24"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+      <span data-i18n="nav_check">Checklist</span>
+    </button>
+    <button class="mob-nav-btn" id="mnav-6" onclick="goToStep(6)">
+      <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+      <span data-i18n="nav_summary">Summary</span>
+    </button>
+  </nav>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Clean Print Sheet -->
+  <div id="print-sheet">
+    <h1>SevaPath — Pre-Visit Preparation Summary</h1>
+    <pre id="print-sheet-body"></pre>
+  </div>
+
+  <script>
+    const UI_TEXT = {
+      en: {
+        top_notice: "<strong>Independent Student Project (Team 6 • IIT Madras BS Degree)</strong> — Not an official UIDAI website. Zero personal ID data collected.",
+        brand_tagline: "Clear steps. Confident visits.",
+        nav_home: "Home",
+        nav_service: "Select Service",
+        nav_req: "Requirements",
+        nav_guide: "Process Guide",
+        mob_guide: "Guide",
+        nav_check: "Checklist",
+        nav_summary: "Summary",
+        btn_reset: "Reset",
+        step_labels: ["Home", "Service", "Requirements", "Process Guide", "Checklist", "Summary"],
+        step_of: (n) => `Step ${n} / 6`,
+        hero_pill: "Guided Aadhaar Visit Preparation • Free & Private",
+        hero_title: 'Prepare before you visit. Avoid "one more trip."',
+        hero_lead: "Review verified official UIDAI guidance, follow six plain-language steps, self-audit your documents, and carry a one-page printable summary before travelling to a centre.",
+        hero_cta_primary: "Start Preparation →",
+        hero_cta_sec: "Jump to Checklist",
+        stat_1_t: "Official Sources Only",
+        stat_1_d: "Direct links to uidai.gov.in & myAadhaar with last-checked date.",
+        stat_2_t: "6 Plain-Language Steps",
+        stat_2_d: "Clear sequence from document prep to retaining your URN slip.",
+        stat_3_t: "Zero Personal Data Stored",
+        stat_3_d: "We never ask for or store your personal identification number.",
+        home_kicker: "3-STEP PREPARATION ROADMAP",
+        home_sec_title: "How SevaPath gets you centre-ready",
+        rm_1_t: "Understand requirements",
+        rm_1_d: "Verify the exact official supporting document list and centre-specific checks instead of relying on outdated blogs.",
+        rm_1_c: "View requirements →",
+        rm_2_t: "Follow the 6 steps",
+        rm_2_d: "Scan the end-to-end visit workflow in clear everyday language, plus suggested questions to ask at the counter.",
+        rm_2_c: "Read process guide →",
+        rm_3_t: "Check your readiness",
+        rm_3_d: "Tick off your interactive 5-item readiness audit and save or print a clean 1-page Visit Summary before leaving home.",
+        rm_3_c: "Open readiness checklist →",
+        s2_kicker: "STEP 2 OF 6 • CONTEXTUAL SETUP",
+        s2_title: "Select your Aadhaar update service",
+        s2_lead: "Choose the update you are preparing for. Your choice automatically tailors the document requirements, 6-step guide, checklist, and visit summary.",
+        s3_kicker: "STEP 3 OF 6 • SOURCE-VERIFIED GUIDANCE",
+        s3_title: "Review requirements & official sources",
+        s3_lead: "Cross-check your original documents against official UIDAI portals so you never get turned away over outdated lists.",
+        s4_kicker: "STEP 4 OF 6 • PLAIN-LANGUAGE WORKFLOW",
+        s4_title: "Understand the 6-step visit process",
+        s4_lead: "Follow these six clear, sequential steps for your selected update so you know exactly what happens before, during, and after the counter visit.",
+        s5_kicker: "STEP 5 OF 6 • SELF-AUDIT BEFORE TRAVELLING",
+        s5_title: "Your pre-visit readiness checklist",
+        s5_lead: "Tick each item as you complete it. Progress syncs live to your portable Visit Summary.",
+        s6_kicker: "STEP 6 OF 6 • PORTABLE PRE-VISIT SNAPSHOT",
+        s6_title: "Your visit summary",
+        s6_lead: "Review your readiness at a glance, print a clean one-page PDF sheet, or save an offline copy before stepping out.",
+        lbl_selected_service: "Selected Service",
+        btn_change: "Change Service",
+        btn_back_home: "← Back to Home",
+        btn_to_req: "Continue to Requirements →",
+        btn_back_service: "← Back to Service",
+        btn_to_guide: "Continue to Process Guide →",
+        btn_back_req: "← Back to Requirements",
+        btn_to_check: "Open Readiness Checklist →",
+        btn_back_guide: "← Back to Process Guide",
+        btn_to_summary: "View Visit Summary →",
+        btn_back_check: "← Edit Checklist or Centre Notes",
+        btn_start_over: "Return to Home",
+        req_centre_heading: "Confirm directly with your chosen centre",
+        verified_badge: "✓ Official Source Verified • Last checked: 14 Dec 2026",
+        src_title: "Verify on Official UIDAI Channels",
+        src_desc: "Always open UIDAI's official portals directly to view the latest accepted document list, fee structure, and centre locator:",
+        helpline: "Official UIDAI Toll-Free Helpline: 1947",
+        qa_heading: "Suggested questions to ask at the centre",
+        meter_heading: "Preparation progress",
+        notes_heading: "My Centre Visit Notes (Optional)",
+        notes_sub: "Stored strictly in your own browser (localStorage) so it appears on your printable Visit Summary.",
+        lbl_centre: "Centre Name / Locality",
+        lbl_time: "Operating Hours / Planned Visit Time",
+        lbl_reminder: "Personal Reminder (e.g., questions to ask)",
+        sum_ov_head: "Live Preparation Overview",
+        st_guide_t: "Official UIDAI guidance",
+        st_guide_s: "Verified official document list & rules",
+        st_doc_t: "Original supporting documents",
+        st_centre_t: "Centre details & visit timing",
+        urn_head: "After your visit: Retain your Acknowledgement Slip",
+        preview_head: "Printable One-Page Sheet Preview",
+        done_lbl: "Reviewed",
+        prep_lbl: "Prepared",
+        conf_lbl: "Confirmed",
+        pend_lbl: "Pending",
+        inprog_lbl: "In progress",
+        to_conf_lbl: "Confirm",
+        centre_placeholder: "To be confirmed before visit",
+        meter_zero: "Tap each completed step below",
+        meter_rem: (n) => `${n} step${n > 1 ? "s" : ""} remaining before your visit`,
+        meter_all: "All 5 preparation checks completed!",
+        of_5: (n) => `${n} of 5`,
+        ready_5: (n) => `${n} / 5 Ready`,
+        home_disclaimer: "<strong>Preparation Guide Only — Not an Official UIDAI Portal</strong>SevaPath is an independent Design Thinking student project (Team 6, IIT Madras BS Degree). Completing this checklist helps organise your visit, but does not book an appointment or guarantee document acceptance at a centre.",
+        s2_caution: "<strong>Before continuing</strong>Confirm your exact update category and applicable lifetime update limits on official UIDAI channels before travelling to a centre.",
+        s3_caution: "<strong>Important Exception Notice</strong>Published checklists may not cover case-specific exceptions (such as spelling mismatches across documents or Head-of-Family updates). Confirm unclear details at the centre first.",
+        s5_caution: "<strong>Preparation Tool Only — Not an Appointment</strong>Completing this self-audit helps ensure you do not forget essential items. It does not reserve a centre token or guarantee operator approval.",
+        s6_caution: "<strong>Independent Academic Prototype (Team 6)</strong>SevaPath is a student Design Thinking project for IIT Madras BS Degree (BSMS4002) and is not affiliated with UIDAI. Confirm final requirements on official UIDAI portals.",
+        btn_print: "🖨 Print / Save PDF",
+        btn_dl: "⬇ Download (.txt)",
+        btn_dl_full: "⬇ Download Offline Summary (.txt)",
+        btn_copy: "📋 Copy Text",
+        ph_centre: "e.g., Nearest Aadhaar Seva Kendra / Post Office",
+        ph_time: "e.g., 10:00 AM – 1:00 PM (Mon–Sat)",
+        ph_reminder: "e.g., Carry original rent agreement + utility bill",
+        urn_items: [
+          "Collect the printed official <strong>Acknowledgement Slip</strong> containing your Update Request Number (URN) and timestamp before leaving the counter.",
+          "Track update status strictly via <strong>myaadhaar.uidai.gov.in</strong> or toll-free helpline <strong>1947</strong>."
+        ],
+        checklist: [
+          { title: "Reviewed latest official UIDAI guidance", desc: "Checked uidai.gov.in rather than relying on outdated unofficial lists." },
+          { title: "Organised original supporting documents", desc: "Packed clean, valid originals matching your selected update type." },
+          { title: "Confirmed centre location & operating hours", desc: "Checked address, token/appointment process, and working days." },
+          { title: "Prepared questions for unclear details", desc: "Noted any case-specific doubts to ask at the counter before starting." },
+          { title: "Ready to verify preview & keep URN slip", desc: "Will check spelling on screen and retain the official Acknowledgement Slip." }
+        ]
+      },
+      hi: {
+        top_notice: "<strong>स्वतंत्र छात्र प्रोजेक्ट (टीम 6 • IIT मद्रास BS डिग्री)</strong> — यह आधिकारिक UIDAI वेबसाइट नहीं है। कोई भी व्यक्तिगत आईडी डेटा एकत्र नहीं किया जाता।",
+        brand_tagline: "स्पष्ट कदम। आत्मविश्वास भरी विज़िट।",
+        nav_home: "होम",
+        nav_service: "सेवा चुनें",
+        nav_req: "आवश्यकताएँ",
+        nav_guide: "प्रक्रिया गाइड",
+        mob_guide: "गाइड",
+        nav_check: "चेकलिस्ट",
+        nav_summary: "सारांश",
+        btn_reset: "रीसेट",
+        step_labels: ["होम", "सेवा", "आवश्यकताएँ", "प्रक्रिया", "चेकलिस्ट", "सारांश"],
+        step_of: (n) => `चरण ${n} / 6`,
+        hero_pill: "आधार केंद्र विज़िट की संपूर्ण तैयारी • निःशुल्क और सुरक्षित",
+        hero_title: 'केंद्र जाने से पहले पूरी तैयारी करें। "एक और चक्कर" से बचें।',
+        hero_lead: "सत्यापित आधिकारिक UIDAI दिशानिर्देश जांचें, 6 सरल चरण समझें, अपने दस्तावेज़ों की जांच करें और घर से निकलने से पहले एक पेज का प्रिंट करने योग्य सारांश तैयार करें।",
+        hero_cta_primary: "तैयारी शुरू करें →",
+        hero_cta_sec: "सीधे चेकलिस्ट पर जाएं",
+        stat_1_t: "केवल आधिकारिक स्रोत",
+        stat_1_d: "अंतिम जांच तिथि के साथ uidai.gov.in और myAadhaar के सीधे लिंक।",
+        stat_2_t: "6 सरल और स्पष्ट चरण",
+        stat_2_d: "दस्तावेज़ जांच से लेकर URN रसीद सहेजने तक की पूरी प्रक्रिया।",
+        stat_3_t: "कोई व्यक्तिगत डेटा संग्रह नहीं",
+        stat_3_d: "हम कभी भी आपका व्यक्तिगत पहचान नंबर नहीं मांगते या सहेजते।",
+        home_kicker: "3-चरणीय तैयारी मार्गदर्शिका",
+        home_sec_title: "SevaPath आपको केंद्र विज़िट के लिए कैसे तैयार करता है",
+        rm_1_t: "आवश्यकताएँ समझें",
+        rm_1_d: "पुराने ब्लॉग्स के बजाय आधिकारिक दस्तावेज़ सूची और केंद्र से जुड़े नियम पहले जांचें।",
+        rm_1_c: "आवश्यकताएँ देखें →",
+        rm_2_t: "6 चरणों का पालन करें",
+        rm_2_d: "आसान भाषा में पूरी प्रक्रिया और काउंटर पर पूछने योग्य ज़रूरी सवाल समझें।",
+        rm_2_c: "प्रक्रिया गाइड पढ़ें →",
+        rm_3_t: "अपनी तैयारी जांचें",
+        rm_3_d: "5-बिंदु चेकलिस्ट पूरी करें और विज़िट सारांश प्रिंट या डाउनलोड करें।",
+        rm_3_c: "चेकलिस्ट खोलें →",
+        s2_kicker: "चरण 2 / 6 • सेवा चयन",
+        s2_title: "अपनी आधार अपडेट सेवा चुनें",
+        s2_lead: "आप किस अपडेट के लिए तैयारी कर रहे हैं, चुनें। आपकी पसंद के अनुसार दस्तावेज़, गाइड, चेकलिस्ट और सारांश स्वतः अपडेट हो जाएंगे।",
+        s3_kicker: "चरण 3 / 6 • आधिकारिक स्रोत एवं दस्तावेज़",
+        s3_title: "आवश्यकताएँ और आधिकारिक स्रोत जांचें",
+        s3_lead: "किसी भी अस्वीकृति से बचने के लिए अपने मूल दस्तावेज़ों को आधिकारिक UIDAI पोर्टल से मिलाएं।",
+        s4_kicker: "चरण 4 / 6 • सरल भाषा में प्रक्रिया",
+        s4_title: "6-चरणीय विज़िट प्रक्रिया समझें",
+        s4_lead: "केंद्र जाने से पहले, वहां पहुंचने पर और बाद में क्या करना है—ये 6 आसान चरण पढ़ें।",
+        s5_kicker: "चरण 5 / 6 • यात्रा से पहले स्व-जांच",
+        s5_title: "आपकी तैयारी चेकलिस्ट",
+        s5_lead: "प्रत्येक पूरा किया गया चरण टिक करें। प्रगति सीधे आपके विज़िट सारांश में दिखेगी।",
+        s6_kicker: "चरण 6 / 6 • पोर्टेबल विज़िट सारांश",
+        s6_title: "आपका विज़िट सारांश",
+        s6_lead: "एक नज़र में अपनी तैयारी देखें, PDF प्रिंट करें या ऑफ़लाइन कॉपी सहेजें।",
+        lbl_selected_service: "चयनित सेवा",
+        btn_change: "सेवा बदलें",
+        btn_back_home: "← होम पर लौटें",
+        btn_to_req: "आवश्यकताओं पर जाएं →",
+        btn_back_service: "← सेवा चयन पर लौटें",
+        btn_to_guide: "प्रक्रिया गाइड पर जाएं →",
+        btn_back_req: "← आवश्यकताओं पर लौटें",
+        btn_to_check: "चेकलिस्ट खोलें →",
+        btn_back_guide: "← प्रक्रिया गाइड पर लौटें",
+        btn_to_summary: "विज़िट सारांश देखें →",
+        btn_back_check: "← चेकलिस्ट या केंद्र नोट्स संपादित करें",
+        btn_start_over: "होम पर लौटें",
+        req_centre_heading: "अपने चुने हुए केंद्र से सीधे पुष्टि करें",
+        verified_badge: "✓ आधिकारिक स्रोत सत्यापित • अंतिम जांच: 14 दिसं 2026",
+        src_title: "आधिकारिक UIDAI पोर्टल पर सत्यापित करें",
+        src_desc: "नवीनतम स्वीकृत दस्तावेज़ सूची, शुल्क और केंद्र लोकेटर के लिए सीधे आधिकारिक पोर्टल खोलें:",
+        helpline: "आधिकारिक UIDAI टोल-फ्री हेल्पलाइन: 1947",
+        qa_heading: "केंद्र पर पूछने के लिए सुझाए गए प्रश्न",
+        meter_heading: "तैयारी की प्रगति",
+        notes_heading: "मेरे केंद्र विज़िट नोट्स (वैकल्पिक)",
+        notes_sub: "केवल आपके ब्राउज़र में सहेजा जाता है ताकि यह आपके प्रिंट सारांश में दिखे।",
+        lbl_centre: "केंद्र का नाम / क्षेत्र",
+        lbl_time: "समय / संभावित विज़िट समय",
+        lbl_reminder: "व्यक्तिगत रिमाइंडर (जैसे दस्तावेज़ या सवाल)",
+        sum_ov_head: "लाइव तैयारी स्थिति",
+        st_guide_t: "आधिकारिक UIDAI दिशानिर्देश",
+        st_guide_s: "सत्यापित दस्तावेज़ सूची और नियम",
+        st_doc_t: "मूल सहायक दस्तावेज़",
+        st_centre_t: "केंद्र का विवरण और समय",
+        urn_head: "विज़िट के बाद: अपनी रसीद (URN स्लिप) संभाल कर रखें",
+        preview_head: "प्रिंट करने योग्य 1-पेज सारांश प्रीव्यू",
+        done_lbl: "समीक्षित",
+        prep_lbl: "तैयार",
+        conf_lbl: "पुष्ट",
+        pend_lbl: "बाकी",
+        inprog_lbl: "प्रगति में",
+        to_conf_lbl: "पुष्टि करें",
+        centre_placeholder: "विज़िट से पहले पुष्टि करें",
+        meter_zero: "नीचे प्रत्येक पूर्ण चरण पर टैप करें",
+        meter_rem: (n) => `विज़िट से पहले ${n} चरण बाकी हैं`,
+        meter_all: "सभी 5 तैयारी जांच पूरी हो गईं!",
+        of_5: (n) => `5 में से ${n}`,
+        ready_5: (n) => `${n} / 5 तैयार`,
+        home_disclaimer: "<strong>केवल तैयारी मार्गदर्शिका — आधिकारिक UIDAI पोर्टल नहीं</strong>SevaPath एक स्वतंत्र छात्र डिज़ाइन थिंकिंग प्रोजेक्ट (टीम 6, IIT मद्रास BS डिग्री) है। यह चेकलिस्ट आपकी तैयारी में मदद करती है, लेकिन अपॉइंटमेंट बुक नहीं करती और केंद्र पर दस्तावेज़ स्वीकृति की गारंटी नहीं देती।",
+        s2_caution: "<strong>आगे बढ़ने से पहले</strong>केंद्र जाने से पहले आधिकारिक UIDAI चैनलों पर अपनी सटीक अपडेट श्रेणी और लागू सीमा नियमों की पुष्टि करें।",
+        s3_caution: "<strong>महत्वपूर्ण अपवाद सूचना</strong>प्रकाशित चेकलिस्ट हर विशेष मामले (जैसे दस्तावेज़ों में नाम की वर्तनी में अंतर या HoF अपडेट) को कवर नहीं कर सकती। अस्पष्ट विवरण की पुष्टि पहले केंद्र पर करें।",
+        s5_caution: "<strong>केवल तैयारी उपकरण — अपॉइंटमेंट नहीं</strong>यह स्व-जांच सुनिश्चित करती है कि आप कोई ज़रूरी चीज़ न भूलें। यह केंद्र टोकन आरक्षित नहीं करती और स्वीकृति की गारंटी नहीं देती।",
+        s6_caution: "<strong>स्वतंत्र शैक्षणिक प्रोटोटाइप (टीम 6)</strong>SevaPath IIT मद्रास BS डिग्री (BSMS4002) का एक छात्र प्रोजेक्ट है और UIDAI से संबद्ध नहीं है। अंतिम जानकारी के लिए आधिकारिक UIDAI पोर्टल देखें।",
+        btn_print: "🖨 प्रिंट / PDF सहेजें",
+        btn_dl: "⬇ डाउनलोड (.txt)",
+        btn_dl_full: "⬇ ऑफ़लाइन सारांश डाउनलोड करें (.txt)",
+        btn_copy: "📋 टेक्स्ट कॉपी करें",
+        ph_centre: "उदा., नज़दीकी आधार सेवा केंद्र / डाकघर",
+        ph_time: "उदा., सुबह 10:00 – दोपहर 1:00 (सोम–शनि)",
+        ph_reminder: "उदा., मूल किराया समझौता + बिजली बिल साथ रखें",
+        urn_items: [
+          "काउंटर छोड़ने से पहले अपना <strong>अपडेट अनुरोध संख्या (URN)</strong> और समय वाली प्रिंटेड रसीद अवश्य लें।",
+          "अपडेट की स्थिति केवल <strong>myaadhaar.uidai.gov.in</strong> या टोल-फ्री हेल्पलाइन <strong>1947</strong> पर ही ट्रैक करें।"
+        ],
+        checklist: [
+          { title: "नवीनतम आधिकारिक UIDAI दिशानिर्देश पढ़े", desc: "अनाधिकारिक सूचियों के बजाय uidai.gov.in पर जांच की।" },
+          { title: "मूल सहायक दस्तावेज़ व्यवस्थित किए", desc: "चुनी गई सेवा के अनुसार साफ और वैध मूल दस्तावेज़ रखे।" },
+          { title: "केंद्र का पता और समय सुनिश्चित किया", desc: "केंद्र की लोकेशन, टोकन/अपॉइंटमेंट नियम और कार्यदिवस जांचे।" },
+          { title: "अस्पष्ट बिंदुओं के लिए सवाल तैयार किए", desc: "काउंटर पर शुरू करने से पहले पूछने वाले विशेष संदेह नोट किए।" },
+          { title: "प्रीव्यू जांचने और URN स्लिप रखने के लिए तैयार", desc: "स्क्रीन पर स्पेलिंग जांचेंगे और आधिकारिक रसीद प्राप्त करेंगे।" }
+        ]
+      }
+    };
+
+    const SERVICES = {
+      address: {
+        en: {
+          title: "Address update",
+          shortDesc: "Proof of Address (PoA) verification, online vs. centre check, and preparation steps.",
+          docHeading: "Supporting documents (Proof of Address — PoA)",
+          docShort: "Original Proof of Address (PoA) document",
+          docs: [
+            "Carry an original, valid Proof of Address (PoA) from the current official UIDAI list (e.g., Passport, Bank/Post Office statement, recent Utility Bill, or valid Rent Agreement).",
+            "Ensure your name spelling on the PoA document matches your existing Aadhaar details to prevent rejection.",
+            "Check on myaadhaar.uidai.gov.in whether your address update can be completed online before travelling."
+          ],
+          centreChecks: [
+            "Confirm whether the centre requires a prior online slot or issues walk-in tokens.",
+            "Ask whether only originals are scanned or if self-attested copies are requested.",
+            "Confirm applicable official update fee and counter operating hours."
+          ],
+          steps: [
+            ["Verify latest UIDAI address rules", "Open uidai.gov.in to confirm your PoA document appears on the latest accepted list."],
+            ["Prepare original PoA document", "Keep the original clean, readable, and consistent with your name spelling."],
+            ["Confirm centre location & hours", "Use myaadhaar.uidai.gov.in to locate an authorised centre and check timings."],
+            ["Clarify special cases early", "For Head-of-Family (HoF) or rent-agreement updates, confirm required formats in advance."],
+            ["Review operator preview screen", "Present originals for scanning and verify every address line on screen before signing."],
+            ["Retain Acknowledgement Slip (URN)", "Save the printed slip with your URN and track status only via myaadhaar.uidai.gov.in or 1947."]
+          ],
+          questions: [
+            "Is my specific Proof of Address document accepted under the current UIDAI document list?",
+            "Do I need a prior online appointment, or are walk-in tokens available today?",
+            "Can I review the exact address spelling on screen before final submission?",
+            "What is the official fee and how do I track status using my Acknowledgement Slip?"
+          ]
+        },
+        hi: {
+          title: "पता अपडेट (Address Update)",
+          shortDesc: "पते के प्रमाण (PoA) की जांच, ऑनलाइन बनाम केंद्र विकल्प और तैयारी चरण।",
+          docHeading: "सहायक दस्तावेज़ (पते का प्रमाण — PoA)",
+          docShort: "मूल पते का प्रमाण (PoA) दस्तावेज़",
+          docs: [
+            "नवीनतम आधिकारिक UIDAI सूची से वैध मूल पते का प्रमाण (जैसे पासपोर्ट, बैंक/डाकघर स्टेटमेंट, बिजली/पानी बिल या वैध रेंट एग्रीमेंट) साथ रखें।",
+            "अस्वीकृति से बचने के लिए सुनिश्चित करें कि दस्तावेज़ पर आपका नाम मौजूदा रिकॉर्ड से मेल खाता हो।",
+            "केंद्र जाने से पहले myaadhaar.uidai.gov.in पर जांचें कि क्या यह अपडेट ऑनलाइन हो सकता है।"
+          ],
+          centreChecks: [
+            "पुष्टि करें कि केंद्र पर ऑनलाइन अपॉइंटमेंट ज़रूरी है या वॉक-इन टोकन मिलता है।",
+            "पूछें कि केवल मूल दस्तावेज़ स्कैन होंगे या फोटोकॉपी भी चाहिए।",
+            "आधिकारिक अपडेट शुल्क और काउंटर के समय की पुष्टि करें।"
+          ],
+          steps: [
+            ["नवीनतम UIDAI पता नियम जांचें", "uidai.gov.in पर सुनिश्चित करें कि आपका PoA दस्तावेज़ स्वीकृत सूची में है।"],
+            ["मूल PoA दस्तावेज़ तैयार रखें", "मूल दस्तावेज़ साफ, पठनीय और सही नाम स्पेलिंग के साथ रखें।"],
+            ["केंद्र का पता और समय जांचें", "myaadhaar.uidai.gov.in से नज़दीकी अधिकृत केंद्र खोजें और समय नोट करें।"],
+            ["विशेष मामलों की पहले पुष्टि करें", "यदि HoF या रेंट एग्रीमेंट उपयोग कर रहे हैं, तो आवश्यक प्रारूप पहले समझ लें।"],
+            ["ऑपरेटर स्क्रीन पर प्रीव्यू जांचें", "सबमिट करने से पहले स्क्रीन पर पता और पिनकोड ध्यान से जांचें।"],
+            ["URN रसीद संभाल कर रखें", "प्रिंटेड रसीद लें और केवल myaadhaar.uidai.gov.in या 1947 पर स्टेटस जांचें।"]
+          ],
+          questions: [
+            "क्या मेरा यह पते का प्रमाण नवीनतम UIDAI सूची के अनुसार मान्य है?",
+            "क्या आज वॉक-इन टोकन उपलब्ध हैं या ऑनलाइन अपॉइंटमेंट अनिवार्य है?",
+            "क्या अंतिम सबमिशन से पहले मैं स्क्रीन पर पते की स्पेलिंग जांच सकता/सकती हूँ?",
+            "आधिकारिक शुल्क कितना है और URN स्लिप से स्टेटस कैसे ट्रैक होगा?"
+          ]
+        }
+      },
+      name: {
+        en: {
+          title: "Name update / correction",
+          shortDesc: "Proof of Identity (PoI), spelling alignment, regional transliteration & Gazette checks.",
+          docHeading: "Supporting documents (Proof of Identity — PoI)",
+          docShort: "Original Proof of Identity (PoI) document",
+          docs: [
+            "Carry an original Proof of Identity (PoI) showing your exact desired name and photograph from UIDAI's current list (e.g., Passport, PAN Card, Voter ID, Driving Licence).",
+            "Major name changes beyond minor spelling fixes may require a Gazette Notification—verify directly on uidai.gov.in.",
+            "Review lifetime name-update limit policies published by UIDAI before submitting."
+          ],
+          centreChecks: [
+            "Confirm whether your correction counts as a minor spelling fix or requires Gazette proof.",
+            "Verify centre timings and token availability before travelling.",
+            "Ensure both English and regional-script spelling are checked carefully during data entry."
+          ],
+          steps: [
+            ["Check official name-update rules", "Confirm acceptable PoI documents and update-limit policies on uidai.gov.in."],
+            ["Organise original PoI proof", "Carry an original photo ID bearing the exact desired name format."],
+            ["Confirm centre timings & slot", "Verify whether your selected Aadhaar Seva Kendra requires an appointment."],
+            ["Prepare exact written spelling", "Write down the desired English and local-language spelling clearly to avoid typos."],
+            ["Verify on-screen preview carefully", "Check both English and regional transliteration before biometric confirmation."],
+            ["Keep your Acknowledgement Slip (URN)", "Retain the printed URN slip and monitor progress on myaadhaar.uidai.gov.in or 1947."]
+          ],
+          questions: [
+            "Does my name correction require only a standard PoI or also a Gazette Notification?",
+            "Will I be able to check both English and regional-script spelling before submission?",
+            "Are there any remaining update-limit rules I should confirm first?",
+            "How can I track verification progress using my Acknowledgement Slip?"
+          ]
+        },
+        hi: {
+          title: "नाम सुधार / अपडेट (Name Update)",
+          shortDesc: "पहचान प्रमाण (PoI), स्पेलिंग मिलान, स्थानीय लिपि और गज़ट नियम।",
+          docHeading: "सहायक दस्तावेज़ (पहचान का प्रमाण — PoI)",
+          docShort: "मूल पहचान प्रमाण (PoI) दस्तावेज़",
+          docs: [
+            "UIDAI की वर्तमान सूची से फोटो और सटीक नाम वाला मूल पहचान प्रमाण (जैसे पासपोर्ट, पैन कार्ड, वोटर आईडी या ड्राइविंग लाइसेंस) रखें।",
+            "बड़े नाम परिवर्तन के लिए गज़ट अधिसूचना की आवश्यकता हो सकती है—uidai.gov.in पर जांचें।",
+            "सबमिट करने से पहले UIDAI द्वारा निर्धारित नाम-अपडेट सीमा नियम जांचें।"
+          ],
+          centreChecks: [
+            "पुष्टि करें कि आपका सुधार सामान्य स्पेलिंग सुधार है या गज़ट प्रमाण ज़रूरी है।",
+            "केंद्र का समय और टोकन नियम पहले से जान लें।",
+            "अंग्रेज़ी और स्थानीय भाषा दोनों में नाम की सही स्पेलिंग जांचना सुनिश्चित करें।"
+          ],
+          steps: [
+            ["आधिकारिक नाम-अपडेट नियम जांचें", "uidai.gov.in पर मान्य PoI दस्तावेज़ और सीमा नियम देखें।"],
+            ["मूल PoI दस्तावेज़ तैयार रखें", "सही नाम वाला मूल फोटो पहचान पत्र साथ रखें।"],
+            ["केंद्र का समय और स्लॉट जांचें", "अपॉइंटमेंट या वॉक-इन टोकन की जानकारी पहले लें।"],
+            ["सटीक स्पेलिंग लिखकर रखें", "टाइपिंग त्रुटि से बचने के लिए अंग्रेज़ी और हिंदी स्पेलिंग स्पष्ट लिख लें।"],
+            ["स्क्रीन प्रीव्यू ध्यान से जांचें", "बायोमेट्रिक पुष्टि से पहले दोनों भाषाओं में नाम जांचें।"],
+            ["URN रसीद सुरक्षित रखें", "प्रिंटेड URN स्लिप लें और myaadhaar.uidai.gov.in या 1947 पर ट्रैक करें।"]
+          ],
+          questions: [
+            "क्या मेरे नाम सुधार के लिए सामान्य PoI पर्याप्त है या गज़ट अधिसूचना चाहिए?",
+            "क्या सबमिट करने से पहले मैं अंग्रेज़ी और हिंदी दोनों स्पेलिंग जांच सकता/सकती हूँ?",
+            "क्या नाम अपडेट की सीमा से जुड़ा कोई नियम ध्यान रखना है?",
+            "रसीद के URN नंबर से स्टेटस कब और कैसे चेक करें?"
+          ]
+        }
+      },
+      dob: {
+        en: {
+          title: "Date of birth update",
+          shortDesc: "Proof of Date of Birth (PoB) rules, one-time update limits, and exception desk checks.",
+          docHeading: "Supporting documents (Proof of Date of Birth — PoB)",
+          docShort: "Original Proof of Date of Birth (PoB)",
+          docs: [
+            "Carry an original, valid Proof of Date of Birth (PoB) from UIDAI's latest list (e.g., Birth Certificate, Passport, or recognised Board Marksheet where applicable).",
+            "Date of Birth updates are tightly regulated—confirm on uidai.gov.in whether your record is already 'Verified' or falls under exception rules.",
+            "Ensure your full name on the PoB matches your Aadhaar record."
+          ],
+          centreChecks: [
+            "Confirm whether a previous DOB update limit has already been used.",
+            "Ask if a signed self-declaration format is needed alongside your original PoB.",
+            "Verify authorised centre operating hours and exception-handling guidance."
+          ],
+          steps: [
+            ["Review UIDAI DOB policy first", "Check the latest PoB list and update-limit circulars on uidai.gov.in."],
+            ["Carry original verified PoB", "Bring an undamaged original Birth Certificate or officially listed PoB document."],
+            ["Check centre & exception rules", "Confirm centre hours and whether exception-desk guidance applies to your case."],
+            ["Check name consistency", "Ensure your name matches across the PoB document and your existing record."],
+            ["Verify exact DD/MM/YYYY entry", "Double-check the day, month, and year on the operator's preview screen."],
+            ["Save Acknowledgement Slip (URN)", "Keep the printed URN receipt and track status on myaadhaar.uidai.gov.in or 1947."]
+          ],
+          questions: [
+            "Is my Birth Certificate / PoB document accepted under the latest UIDAI circular?",
+            "Does this update require a signed self-declaration format at the centre?",
+            "If a DOB limit exception applies, what is the official procedure to follow?",
+            "Can I confirm the exact DD/MM/YYYY date on screen before final authorisation?"
+          ]
+        },
+        hi: {
+          title: "जन्म तिथि अपडेट (Date of Birth)",
+          shortDesc: "जन्म तिथि प्रमाण (PoB), एक-बार अपडेट सीमा और अपवाद प्रक्रिया की जांच।",
+          docHeading: "सहायक दस्तावेज़ (जन्म तिथि का प्रमाण — PoB)",
+          docShort: "मूल जन्म तिथि प्रमाण (PoB)",
+          docs: [
+            "UIDAI की नवीनतम सूची से मूल और वैध जन्म तिथि प्रमाण (जैसे जन्म प्रमाण पत्र, पासपोर्ट या मान्य बोर्ड मार्कशीट) रखें।",
+            "जन्म तिथि अपडेट पर सख्त नियम लागू होते हैं—uidai.gov.in पर अपडेट सीमा और अपवाद नियम पहले जांचें।",
+            "सुनिश्चित करें कि दस्तावेज़ पर आपका नाम आपके आधार रिकॉर्ड से मेल खाता हो।"
+          ],
+          centreChecks: [
+            "पुष्टि करें कि क्या जन्म तिथि अपडेट की सीमा पहले ही उपयोग हो चुकी है।",
+            "पूछें कि क्या मूल PoB के साथ स्व-घोषणा पत्र (Self-Declaration) आवश्यक है।",
+            "अधिकृत केंद्र का समय और अपवाद प्रक्रिया की जानकारी लें।"
+          ],
+          steps: [
+            ["UIDAI जन्म तिथि नीति पढ़ें", "uidai.gov.in पर मान्य PoB सूची और सीमा नियम जांचें।"],
+            ["मूल सत्यापित PoB साथ रखें", "साफ और मूल जन्म प्रमाण पत्र या स्वीकृत PoB दस्तावेज़ रखें।"],
+            ["केंद्र व अपवाद नियम पुष्टि करें", "केंद्र के समय और किसी विशेष फॉर्म की आवश्यकता पहले जांचें।"],
+            ["नाम का मिलान करें", "सुनिश्चित करें कि दस्तावेज़ और रिकॉर्ड में नाम एक जैसा हो।"],
+            ["DD/MM/YYYY प्रविष्टि जांचें", "ऑपरेटर की स्क्रीन पर दिन, माह और वर्ष ध्यान से सत्यापित करें।"],
+            ["URN रसीद सुरक्षित रखें", "प्रिंटेड रसीद संभालें और myaadhaar.uidai.gov.in या 1947 पर ट्रैक करें।"]
+          ],
+          questions: [
+            "क्या मेरा जन्म प्रमाण पत्र / PoB नवीनतम UIDAI परिपत्र के अनुसार मान्य है?",
+            "क्या इसके साथ हस्ताक्षरित स्व-घोषणा फॉर्म भी जमा करना होगा?",
+            "यदि जन्म तिथि सीमा अपवाद लागू हो, तो आधिकारिक प्रक्रिया क्या है?",
+            "क्या अंतिम पुष्टि से पहले मैं स्क्रीन पर DD/MM/YYYY जांच सकता/सकती हूँ?"
+          ]
+        }
+      },
+      other: {
+        en: {
+          title: "Mobile, biometric or other update",
+          shortDesc: "In-person mobile number link, biometric refresh (photo/fingerprints/iris), and centre checks.",
+          docHeading: "Requirements (In-person Biometric / Mobile / Other)",
+          docShort: "In-person verification & basic ID readiness",
+          docs: [
+            "Mobile number linking and biometric updates (photo, fingerprints, iris) must be completed in person at an authorised centre.",
+            "Typically no separate supporting document is needed for mobile/biometric-only updates, though carrying basic photo ID is good practice—verify on uidai.gov.in.",
+            "Check mandatory child biometric update schedules (ages 5 and 15) if preparing for a child."
+          ],
+          centreChecks: [
+            "Confirm biometric scanner availability and centre operating hours.",
+            "Ask whether online appointment booking speeds up biometric slots.",
+            "Confirm the official UIDAI fee for demographic vs. biometric updates."
+          ],
+          steps: [
+            ["Confirm update rules on uidai.gov.in", "Verify whether your request needs biometric capture, mobile linking, or documents."],
+            ["Carry active mobile & basic ID", "Bring the active mobile phone (for linking) fully charged along with basic ID."],
+            ["Locate an authorised centre", "Use myaadhaar.uidai.gov.in to find an active Aadhaar Seva Kendra or bank/post centre."],
+            ["Confirm official fees & tokens", "Check fee schedule and whether walk-ins or appointments are used."],
+            ["Complete in-person capture", "Follow operator guidance and verify your mobile digits on screen before final approval."],
+            ["Keep your Acknowledgement Slip (URN)", "Save the printed URN receipt and track status on myaadhaar.uidai.gov.in or 1947."]
+          ],
+          questions: [
+            "Do I need any supporting document for a mobile number or biometric-only update?",
+            "Are biometric capture devices working and tokens open for today?",
+            "Can I verify the new mobile number digits on screen before submission?",
+            "How soon can I track update status using the URN on my Acknowledgement Slip?"
+          ]
+        },
+        hi: {
+          title: "मोबाइल, बायोमेट्रिक या अन्य अपडेट",
+          shortDesc: "केंद्र पर मोबाइल नंबर लिंकिंग, बायोमेट्रिक अपडेट (फोटो/फिंगरप्रिंट/आइरिस) और तैयारी।",
+          docHeading: "आवश्यकताएँ (बायोमेट्रिक / मोबाइल / अन्य अपडेट)",
+          docShort: "व्यक्तिगत सत्यापन व सामान्य पहचान तैयारी",
+          docs: [
+            "मोबाइल नंबर जोड़ने और बायोमेट्रिक अपडेट (फोटो, फिंगरप्रिंट, आइरिस) के लिए अधिकृत केंद्र पर स्वयं उपस्थित होना आवश्यक है।",
+            "आमतौर पर केवल मोबाइल/बायोमेट्रिक अपडेट के लिए अलग दस्तावेज़ नहीं लगता, फिर भी सामान्य पहचान पत्र साथ रखें—uidai.gov.in पर पुष्टि करें।",
+            "बच्चों के लिए अनिवार्य बायोमेट्रिक अपडेट (5 और 15 वर्ष की आयु) की जानकारी जांचें।"
+          ],
+          centreChecks: [
+            "केंद्र पर बायोमेट्रिक मशीन के चालू होने और कार्य समय की पुष्टि करें।",
+            "पूछें कि ऑनलाइन अपॉइंटमेंट से समय बचता है या वॉक-इन सुविधा है।",
+            "डेमोग्राफिक बनाम बायोमेट्रिक अपडेट के आधिकारिक शुल्क की पुष्टि करें।"
+          ],
+          steps: [
+            ["uidai.gov.in पर नियम पुष्टि करें", "जांचें कि आपके अनुरोध में केवल बायोमेट्रिक/मोबाइल है या दस्तावेज़ भी चाहिए।"],
+            ["सक्रिय मोबाइल फोन साथ रखें", "लिंक करने वाला मोबाइल नंबर चार्ज और सक्रिय अवस्था में साथ ले जाएं।"],
+            ["अधिकृत केंद्र खोजें", "myaadhaar.uidai.gov.in से नज़दीकी सक्रिय केंद्र या बैंक/डाकघर केंद्र खोजें।"],
+            ["शुल्क और टोकन नियम जानें", "आधिकारिक शुल्क और टोकन/अपॉइंटमेंट प्रक्रिया समझें।"],
+            ["केंद्र पर प्रक्रिया पूरी करें", "सबमिट करने से पहले स्क्रीन पर अपना मोबाइल नंबर ध्यान से जांचें।"],
+            ["URN रसीद सुरक्षित रखें", "प्रिंटेड रसीद लें और myaadhaar.uidai.gov.in या 1947 पर स्टेटस ट्रैक करें।"]
+          ],
+          questions: [
+            "क्या मोबाइल या केवल बायोमेट्रिक अपडेट के लिए कोई दस्तावेज़ आवश्यक है?",
+            "क्या आज बायोमेट्रिक मशीन चालू है और टोकन उपलब्ध हैं?",
+            "क्या सबमिट करने से पहले मैं स्क्रीन पर मोबाइल नंबर के अंक जांच सकता/सकती हूँ?",
+            "रसीद के URN से स्टेटस कितने समय बाद चेक किया जा सकता है?"
+          ]
+        }
+      }
+    };
+
+    const STORAGE_KEY = "sevapath_web_gp3_v2";
+    let state = {
+      step: 1,
+      lang: "en",
+      service: "address",
+      checked: [false, false, false, false, false],
+      centre: "",
+      time: "",
+      reminder: "",
+      visited: [1]
+    };
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && SERVICES[parsed.service] && Array.isArray(parsed.checked) && parsed.checked.length === 5) {
+            state = { ...state, ...parsed };
+          }
+        }
+      } catch (e) {}
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {}
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.classList.add("show");
+      clearTimeout(window._toastId);
+      window._toastId = setTimeout(() => t.classList.remove("show"), 2200);
+    }
+
+    function setLang(lang) {
+      if (lang !== "en" && lang !== "hi") return;
+      state.lang = lang;
+      saveState();
+      document.documentElement.lang = lang;
+      document.getElementById("lang-en").classList.toggle("active", lang === "en");
+      document.getElementById("lang-hi").classList.toggle("active", lang === "hi");
+      renderAll();
+      showToast(lang === "hi" ? "भाषा: हिन्दी" : "Language: English");
+    }
+
+    function goToStep(stepNum) {
+      state.step = stepNum;
+      if (!state.visited.includes(stepNum)) state.visited.push(stepNum);
+      saveState();
+
+      document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
+      const el = document.getElementById("view-" + stepNum);
+      if (el) el.classList.add("active");
+
+      // Desktop Nav Active
+      for (let i = 1; i <= 6; i++) {
+        const d = document.getElementById("dnav-" + i);
+        if (d) d.classList.toggle("active", i === stepNum);
+      }
+
+      // Mobile Bottom Nav Active
+      document.querySelectorAll(".mob-nav-btn").forEach(b => b.classList.remove("active"));
+      if (stepNum === 1) document.getElementById("mnav-1").classList.add("active");
+      else if (stepNum >= 2 && stepNum <= 4) document.getElementById("mnav-3").classList.add("active");
+      else if (stepNum === 5) document.getElementById("mnav-5").classList.add("active");
+      else if (stepNum === 6) document.getElementById("mnav-6").classList.add("active");
+
+      renderAll();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function selectService(key) {
+      if (!SERVICES[key]) return;
+      state.service = key;
+      saveState();
+      renderAll();
+    }
+
+    function toggleCheck(idx) {
+      state.checked[idx] = !state.checked[idx];
+      saveState();
+      renderChecklistAndSummary();
+    }
+
+    function updateNotes() {
+      state.centre = document.getElementById("input-centre").value.trim();
+      state.time = document.getElementById("input-time").value.trim();
+      state.reminder = document.getElementById("input-reminder").value.trim();
+      saveState();
+      renderSummaryOnly();
+    }
+
+    function renderAll() {
+      const ui = UI_TEXT[state.lang];
+      const svc = SERVICES[state.service][state.lang];
+
+      // Top notice & static text
+      document.getElementById("top-notice").innerHTML = ui.top_notice;
+      document.getElementById("brand-tagline").textContent = ui.brand_tagline;
+
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.getAttribute("data-i18n");
+        if (ui[key]) el.textContent = ui[key];
+      });
+
+      // Stepper
+      document.getElementById("step-count-pill").textContent = ui.step_of(state.step);
+      document.getElementById("top-progress-bar").style.width = `${(state.step / 6) * 100}%`;
+      document.getElementById("stepper-chips").innerHTML = ui.step_labels.map((lbl, idx) => {
+        const n = idx + 1;
+        const isActive = n === state.step;
+        const isVisited = n < state.step && state.visited.includes(n);
+        return `
+          <button class="step-chip ${isActive ? 'active' : ''} ${isVisited ? 'visited' : ''}" onclick="goToStep(${n})">
+            <span class="dot">${isVisited ? '✓' : n}</span>
+            <span>${lbl}</span>
+          </button>
+        `;
+      }).join("");
+
+      // Home copy
+      const setTxt = (id, val) => { const e = document.getElementById(id); if (e) e.textContent = val; };
+      setTxt("hero-pill", ui.hero_pill);
+      setTxt("hero-title", ui.hero_title);
+      setTxt("hero-lead", ui.hero_lead);
+      setTxt("hero-cta-primary", ui.hero_cta_primary);
+      setTxt("hero-cta-sec", ui.hero_cta_sec);
+      setTxt("stat-1-t", ui.stat_1_t); setTxt("stat-1-d", ui.stat_1_d);
+      setTxt("stat-2-t", ui.stat_2_t); setTxt("stat-2-d", ui.stat_2_d);
+      setTxt("stat-3-t", ui.stat_3_t); setTxt("stat-3-d", ui.stat_3_d);
+      setTxt("home-kicker", ui.home_kicker);
+      setTxt("home-sec-title", ui.home_sec_title);
+      setTxt("rm-1-t", ui.rm_1_t); setTxt("rm-1-d", ui.rm_1_d); setTxt("rm-1-c", ui.rm_1_c);
+      setTxt("rm-2-t", ui.rm_2_t); setTxt("rm-2-d", ui.rm_2_d); setTxt("rm-2-c", ui.rm_2_c);
+      setTxt("rm-3-t", ui.rm_3_t); setTxt("rm-3-d", ui.rm_3_d); setTxt("rm-3-c", ui.rm_3_c);
+
+      // Step headings
+      setTxt("s2-kicker", ui.s2_kicker); setTxt("s2-title", ui.s2_title); setTxt("s2-lead", ui.s2_lead);
+      setTxt("s3-kicker", ui.s3_kicker); setTxt("s3-title", ui.s3_title); setTxt("s3-lead", ui.s3_lead);
+      setTxt("s4-kicker", ui.s4_kicker); setTxt("s4-title", ui.s4_title); setTxt("s4-lead", ui.s4_lead);
+      setTxt("s5-kicker", ui.s5_kicker); setTxt("s5-title", ui.s5_title); setTxt("s5-lead", ui.s5_lead);
+      setTxt("s6-kicker", ui.s6_kicker); setTxt("s6-title", ui.s6_title); setTxt("s6-lead", ui.s6_lead);
+
+      // Step 2 Service Radio Grid
+      document.getElementById("service-cards-grid").innerHTML = Object.keys(SERVICES).map(key => {
+        const s = SERVICES[key][state.lang];
+        const sel = key === state.service;
+        return `
+          <div class="service-card ${sel ? 'selected' : ''}" onclick="selectService('${key}')" role="radio" aria-checked="${sel}" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){selectService('${key}');event.preventDefault();}">
+            <div class="radio-ring"></div>
+            <div>
+              <strong>${s.title}</strong>
+              <p>${s.shortDesc}</p>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      // Step 3 Requirements
+      setTxt("req-service-name", svc.title);
+      setTxt("req-doc-heading", svc.docHeading);
+      setTxt("req-centre-heading", ui.req_centre_heading);
+      setTxt("verified-badge", ui.verified_badge);
+      setTxt("src-title", ui.src_title);
+      setTxt("src-desc", ui.src_desc);
+      setTxt("helpline-box", ui.helpline);
+      document.getElementById("req-doc-list").innerHTML = svc.docs.map(d => `<li>${d}</li>`).join("");
+      document.getElementById("req-centre-list").innerHTML = svc.centreChecks.map(c => `<li>${c}</li>`).join("");
+
+      // Step 4 Process Guide
+      setTxt("guide-service-name", svc.title);
+      setTxt("qa-heading", ui.qa_heading);
+      document.getElementById("steps-grid").innerHTML = svc.steps.map((st, idx) => `
+        <div class="step-card">
+          <div class="step-num">${idx + 1}</div>
+          <div>
+            <strong>${st[0]}</strong>
+            <p>${st[1]}</p>
+          </div>
+        </div>
+      `).join("");
+      document.getElementById("qa-list").innerHTML = svc.questions.map(q => `<li>${q}</li>`).join("");
+
+      // Step 5 Labels & Notes sync
+      setTxt("meter-heading", ui.meter_heading);
+      setTxt("notes-heading", ui.notes_heading);
+      setTxt("notes-sub", ui.notes_sub);
+      setTxt("lbl-centre", ui.lbl_centre);
+      setTxt("lbl-time", ui.lbl_time);
+      setTxt("lbl-reminder", ui.lbl_reminder);
+      setTxt("sum-ov-head", ui.sum_ov_head);
+      setTxt("st-guide-t", ui.st_guide_t);
+      setTxt("st-guide-s", ui.st_guide_s);
+      setTxt("st-doc-t", ui.st_doc_t);
+      setTxt("st-centre-t", ui.st_centre_t);
+      setTxt("urn-head", ui.urn_head);
+      setTxt("preview-head", ui.preview_head);
+
+      const setHtml = (id, val) => { const e = document.getElementById(id); if (e && val) e.innerHTML = val; };
+      setHtml("home-disclaimer", ui.home_disclaimer);
+      setHtml("s2-caution", ui.s2_caution);
+      setHtml("s3-caution", ui.s3_caution);
+      setHtml("s5-caution", ui.s5_caution);
+      setHtml("s6-caution", ui.s6_caution);
+      setTxt("btn-print-top", ui.btn_print);
+      setTxt("btn-dl-top", ui.btn_dl);
+      setTxt("btn-print-main", ui.btn_print);
+      setTxt("btn-copy-main", ui.btn_copy);
+      setTxt("btn-dl-main", ui.btn_dl_full);
+      if (ui.urn_items) {
+        document.getElementById("urn-list").innerHTML = ui.urn_items.map(x => `<li>${x}</li>`).join("");
+      }
+
+      const ic = document.getElementById("input-centre");
+      const it = document.getElementById("input-time");
+      const ir = document.getElementById("input-reminder");
+      if (ic && ui.ph_centre) ic.placeholder = ui.ph_centre;
+      if (it && ui.ph_time) it.placeholder = ui.ph_time;
+      if (ir && ui.ph_reminder) ir.placeholder = ui.ph_reminder;
+      if (document.activeElement !== ic) ic.value = state.centre;
+      if (document.activeElement !== it) it.value = state.time;
+      if (document.activeElement !== ir) ir.value = state.reminder;
+
+      renderChecklistAndSummary();
+    }
+
+    function renderChecklistAndSummary() {
+      const ui = UI_TEXT[state.lang];
+      const done = state.checked.filter(Boolean).length;
+
+      document.getElementById("meter-count").textContent = ui.of_5(done);
+      document.getElementById("meter-fill").style.width = `${(done / 5) * 100}%`;
+      document.getElementById("meter-sub").textContent =
+        done === 0 ? ui.meter_zero : (done < 5 ? ui.meter_rem(5 - done) : ui.meter_all);
+
+      document.getElementById("checklist-container").innerHTML = ui.checklist.map((item, idx) => {
+        const isChk = state.checked[idx];
+        return `
+          <div class="check-item ${isChk ? 'checked' : ''}" onclick="toggleCheck(${idx})" role="checkbox" aria-checked="${isChk}" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){toggleCheck(${idx});event.preventDefault();}">
+            <div class="chk-box">${isChk ? '✓' : ''}</div>
+            <div>
+              <strong>${item.title}</strong>
+              <span>${item.desc}</span>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      renderSummaryOnly();
+    }
+
+    function renderSummaryOnly() {
+      const ui = UI_TEXT[state.lang];
+      const svc = SERVICES[state.service][state.lang];
+      const done = state.checked.filter(Boolean).length;
+
+      document.getElementById("sum-service-name").textContent = svc.title;
+      document.getElementById("sum-ready-badge").textContent = ui.ready_5(done);
+      document.getElementById("sum-doc-sub").textContent = svc.docShort;
+
+      const setPill = (id, ok, okTxt, noTxt) => {
+        const el = document.getElementById(id);
+        el.textContent = ok ? okTxt : noTxt;
+        el.className = "badge " + (ok ? "badge-done" : "badge-pending");
+      };
+
+      setPill("sum-pill-guidance", state.checked[0], ui.done_lbl, ui.pend_lbl);
+      setPill("sum-pill-docs", state.checked[1], ui.prep_lbl, ui.inprog_lbl);
+      const centreOk = state.checked[2] || state.centre.length > 0;
+      setPill("sum-pill-centre", centreOk, ui.conf_lbl, ui.to_conf_lbl);
+
+      const centreStr = state.centre
+        ? `${state.centre}${state.time ? " • " + state.time : ""}`
+        : ui.centre_placeholder;
+      document.getElementById("sum-centre-sub").textContent = centreStr;
+
+      const summaryTxt = buildSummaryText();
+      document.getElementById("summary-preview-text").textContent = summaryTxt;
+      document.getElementById("print-sheet-body").textContent = summaryTxt;
+    }
+
+    function buildSummaryText() {
+      const ui = UI_TEXT[state.lang];
+      const svc = SERVICES[state.service][state.lang];
+      const done = state.checked.filter(Boolean).length;
+      const lines = [
+        "SEVAPATH — PRE-VISIT PREPARATION SUMMARY",
+        "Team 6 • IIT Madras BS Degree (BSMS4002) • Independent Student Project",
+        "======================================================================",
+        `Selected Service : ${svc.title}`,
+        `Readiness Score  : ${done} of 5 checks completed`,
+        `Centre / Locality: ${state.centre || ui.centre_placeholder}`,
+        `Planned Timing   : ${state.time || "Confirm operating hours before travelling"}`,
+        ...(state.reminder ? [`Personal Note    : ${state.reminder}`] : []),
+        "",
+        "READINESS CHECKLIST:",
+        ...ui.checklist.map((it, i) => `  [${state.checked[i] ? "X" : " "}] ${it.title}`),
+        "",
+        "OFFICIAL VERIFIED SOURCES (Last checked: 14 Dec 2026):",
+        "  • Official UIDAI Portal     : https://uidai.gov.in/",
+        "  • myAadhaar & Centre Locator: https://myaadhaar.uidai.gov.in/",
+        "  • Official Toll-Free Help   : 1947",
+        "",
+        "SUGGESTED QUESTIONS TO ASK AT THE CENTRE:",
+        ...svc.questions.map((q, i) => `  ${i + 1}. ${q}`),
+        "",
+        "AFTER YOUR VISIT:",
+        "  • Retain your official Acknowledgement Slip (URN) & timestamp.",
+        "  • Track status only on myaadhaar.uidai.gov.in or helpline 1947.",
+        "",
+        "DISCLAIMER: SevaPath is an independent preparation guide, not an official",
+        "UIDAI app. Completing this checklist does not book an appointment or",
+        "guarantee document acceptance at a service centre."
+      ];
+      return lines.join("\n");
+    }
+
+    function printSummary() {
+      document.getElementById("print-sheet-body").textContent = buildSummaryText();
+      window.print();
+    }
+
+    function downloadSummary() {
+      const blob = new Blob([buildSummaryText()], { type: "text/plain;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `SevaPath_${state.service}_Visit_Summary.txt`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast(state.lang === "hi" ? "सारांश डाउनलोड हो गया!" : "Offline summary downloaded!");
+    }
+
+    function copySummary() {
+      const txt = buildSummaryText();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).then(() => {
+          showToast(state.lang === "hi" ? "सारांश कॉपी हो गया!" : "Summary copied to clipboard!");
+        }).catch(() => showToast("Copy failed — use Download instead."));
+      } else {
+        showToast("Use Download or Print button.");
+      }
+    }
+
+    function resetApp() {
+      state = {
+        step: 1,
+        lang: state.lang,
+        service: "address",
+        checked: [false, false, false, false, false],
+        centre: "",
+        time: "",
+        reminder: "",
+        visited: [1]
+      };
+      saveState();
+      goToStep(1);
+      showToast(state.lang === "hi" ? "डेमो 0 / 5 पर रीसेट किया गया" : "Checklist & notes reset to 0 / 5");
+    }
+
+    // Boot
+    loadState();
+    document.getElementById("lang-en").classList.toggle("active", state.lang === "en");
+    document.getElementById("lang-hi").classList.toggle("active", state.lang === "hi");
+    goToStep(state.step || 1);
+  </script>
+</body>
+</html>
